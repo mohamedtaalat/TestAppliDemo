@@ -1,0 +1,18 @@
+{
+  "Test1":{
+    "username": "admin",
+    "password": "admin"
+  },
+  "Test2": {
+    "username": "admin",
+    "password": 12345
+  },
+  "Test3":{
+    "username": "mohamed",
+    "password": "admin"
+  },
+  "Test4":{
+    "username": "",
+    "password": ""
+  }
+}
